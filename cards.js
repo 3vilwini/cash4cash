@@ -110,7 +110,7 @@ const P = [
   "spiral": true,
   "nowires": true,
   "sKind": "inverted",
-  "glyph": "img/after-hours-cherries.gif",
+  "glyph": "img/after-hours-glyph.gif",
   "suit": "joker",
   "pole": "neither",
   "s": "AFTER HOURS is a shared space + <i>prix libre</i> bar in Paris that operates through informal economies: nightlife, skill sharing, gambling, barter, mutual aid...",
