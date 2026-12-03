@@ -365,6 +365,7 @@ const veil = document.getElementById('veil');
 function riffle(){
   if(riffling || busy) return;
   riffling = true; busy = true;
+  document.body.classList.add('riffled');
 
   // handled, not re-dealt
   const openCard = document.querySelector('.plate.on');
@@ -448,10 +449,16 @@ function unveil(){
   frozen = false;
   setTimeout(function(){
     riffling = false; busy = false;
+    document.body.classList.remove('riffled');
     plates.forEach(function(p){ p.style.willChange = ''; });
   }, 760);
 }
-veil.addEventListener('click', function(){ if(!busy) unveil(); });
+// while the bio is up, any click puts the cards back
+document.addEventListener('click', function(e){
+  if(!riffling) return;
+  e.preventDefault(); e.stopPropagation();
+  if(!busy) unveil();
+}, true);
 addEventListener('keydown', function(e){ if(e.key === 'Escape' && !busy) unveil(); });
 
 lay();
