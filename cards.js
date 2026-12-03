@@ -113,7 +113,7 @@ const P = [
   "glyph": "img/after-hours-cherries.gif",
   "suit": "joker",
   "pole": "neither",
-  "s": "AFTER HOURS is a shared space + <i>prix libre</i> bar in Paris that operates through informal economies \u2014 nightlife, gambling, barter, mutual aid \u2014 to redistribute what is extracted during the \u201cday.\u201d",
+  "s": "AFTER HOURS is a shared space + <i>prix libre</i> bar in Paris that operates through informal economies: nightlife, skill sharing, gambling, barter, mutual aid...",
   "extra": [
    {
     "from": "n0",
